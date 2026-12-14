@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بوبو فن سيتي - أرابيلا بلازا مول | عرض المدارس والحضانات</title>
+<meta name="description" content="بوبو فن سيتي أرابيلا بلازا مول، التجمع الخامس: رحلات الحضانات والمدارس من أول سنة لـ ٧ سنين. ساعتين ١٥٠ جنيه، ٣ ساعات ١٨٠، ٤ ساعات ٢١٠، الوجبة ١٠٠ جنيه، والمشرفين المرافقين مجاناً. الحجز: 01100352180.">
+<meta property="og:title" content="بوبو فن سيتي - أرابيلا بلازا مول | عرض المدارس والحضانات">
+<meta property="og:description" content="مدينة ألعاب داخلية للحضانات والمدارس من أول سنة لـ ٧ سنين. ساعتين ١٥٠ جنيه.">
+<meta property="og:image" content="assets/play-structure.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236b2d91'/%3E%3Ctext x='32' y='46' font-family='Arial' font-size='32' font-weight='bold' text-anchor='middle' fill='%23ffd23f'%3EB%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#fdf8f2; --panel:#ffffff; --line:#eadfce;
+    --purple:#6b2d91; --purple-dark:#4b1c68; --yellow:#ffd23f; --pink:#ff5fa2;
+    --text:#2a1a33; --muted:#6f6478;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.75; -webkit-text-size-adjust:100%;
+  }
+  img,video{max-width:100%; display:block}
+  a{color:inherit}
+  .wrap{width:100%; max-width:1080px; margin:0 auto; padding:0 18px}
+
+  /* top bar */
+  .bar{position:sticky; top:0; z-index:20; background:rgba(253,248,242,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+  .bar .wrap{display:flex; align-items:center; justify-content:space-between; gap:12px; height:58px}
+  .brand{font-weight:800; font-size:18px; color:var(--purple); white-space:nowrap}
+  .brand span{color:var(--pink)}
+  .callbtn{display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-weight:800; font-size:15px;
+    padding:9px 16px; border-radius:999px; color:var(--purple-dark); background:var(--yellow);
+    box-shadow:0 6px 16px rgba(255,210,63,.45)}
+  .callbtn.big{font-size:17px; padding:13px 26px; margin-top:6px}
+
+  /* hero */
+  .hero{position:relative; overflow:hidden; border-bottom:1px solid var(--line); background:var(--purple-dark)}
+  .hero img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.32}
+  .hero .veil{position:absolute; inset:0; background:linear-gradient(180deg,rgba(75,28,104,.55),rgba(75,28,104,.92))}
+  .hero .wrap{position:relative; padding:64px 18px 56px; text-align:center; color:#fff}
+  .kicker{display:inline-block; font-size:14px; font-weight:800; color:var(--purple-dark); background:var(--yellow);
+    padding:4px 16px; border-radius:999px; margin-bottom:18px}
+  h1{font-size:clamp(28px,6vw,50px); line-height:1.3; margin:0 0 12px; font-weight:800}
+  h1 .grad{color:var(--yellow)}
+  .lead{font-size:clamp(16px,2.4vw,20px); color:#f0e6f8; margin:0 auto 22px; max-width:660px}
+  .pills{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:26px}
+  .pill{font-size:14px; padding:7px 14px; border:1px solid rgba(255,255,255,.28); border-radius:999px; background:rgba(255,255,255,.12)}
+
+  /* sections */
+  section{padding:52px 0}
+  h2{font-size:clamp(22px,3.6vw,32px); margin:0 0 8px; font-weight:800; color:var(--purple)}
+  .sub{color:var(--muted); margin:0 0 26px; font-size:16px}
+
+  /* cards */
+  .cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:22px; position:relative;
+    box-shadow:0 10px 26px rgba(107,45,145,.07)}
+  .card .price{font-size:30px; font-weight:800; margin:0; color:var(--purple)}
+  .card .price small{font-size:14px; font-weight:600; color:var(--muted)}
+  .card ul{margin:12px 0 0; padding-inline-start:20px; color:var(--text)}
+  .card .tag{position:absolute; top:-12px; inset-inline-start:18px; background:var(--pink); color:#fff; font-size:12px; font-weight:800;
+    padding:3px 12px; border-radius:999px}
+  .card .name{font-size:18px; font-weight:800; margin:0 0 4px; color:var(--purple-dark)}
+
+  /* facts */
+  .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:18px}
+  .fact{background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:14px 16px}
+  .fact .k{color:var(--muted); font-size:13px; margin-bottom:2px}
+  .fact .v{font-weight:700; font-size:16px}
+
+  /* lists */
+  .acts{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:0; padding:0; list-style:none}
+  .acts li{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-weight:600}
+  .acts li::before{content:"★"; color:var(--pink); margin-inline-end:8px}
+
+  /* poster */
+  .poster{display:grid; gap:24px; align-items:center; background:var(--panel); border:1px solid var(--line);
+    border-radius:24px; padding:18px}
+  .poster img{border-radius:16px; width:100%}
+  .poster .txt p{margin:0 0 10px}
+  @media (min-width:820px){ .poster{grid-template-columns:minmax(0,420px) minmax(0,1fr); padding:24px} }
+
+  /* gallery */
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px}
+  .grid figure{margin:0; background:var(--panel); border:1px solid var(--line); border-radius:16px; overflow:hidden}
+  .grid img{width:100%; height:260px; object-fit:cover}
+  .grid figcaption{padding:10px 12px; font-size:14px; color:var(--muted)}
+
+  /* videos */
+  .vids{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px}
+  .vid{background:var(--panel); border:1px solid var(--line); border-radius:18px; overflow:hidden}
+  .vid video{width:100%; max-height:560px; background:#000}
+  .vid figcaption{padding:12px 14px; color:var(--muted); font-size:14px}
+
+  /* booking */
+  .book{background:var(--yellow); border-radius:24px; padding:30px; color:var(--purple-dark)}
+  .book h2{color:var(--purple-dark); margin-top:0}
+  .book .phone{font-size:30px; font-weight:800; margin:8px 0; direction:ltr; text-align:right}
+  .book p{margin:0 0 6px}
+  .book .rows{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:14px}
+  .book .k{font-size:14px; opacity:.75; margin-bottom:2px}
+  .book .v{font-weight:800; font-size:18px}
+  .book a.wa{display:inline-flex; align-items:center; gap:8px; margin-top:14px; background:var(--purple); color:#fff;
+    text-decoration:none; font-weight:800; padding:12px 22px; border-radius:999px}
+  footer{border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:14px; text-align:center}
+  @media (max-width:720px){
+    .hero .wrap{padding:46px 18px 40px}
+    section{padding:40px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="brand">بوبو فن سيتي <span>· Boo Boo</span></div>
+    <a class="callbtn" href="tel:+201100352180">01100352180 ☎</a>
+  </div>
+</div>
+
+<header class="hero">
+  <img src="assets/play-structure.jpg" alt="البلاي ستراكتشر جوه بوبو فن سيتي أرابيلا">
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="kicker">عرض المدارس والحضانات</div>
+    <h1>بوبو فن سيتي <span class="grad">أرابيلا بلازا مول</span><br>مدينة ألعاب لرحلات الحضانات والمدارس</h1>
+    <p class="lead">مدينة ألعاب داخلية مغلقة ومكيفة جوه أرابيلا بلازا مول في التجمع الخامس، من أول سنة لـ ٧ سنين، وكل الأنشطة على مستوى الأرض.</p>
+    <div class="pills">
+      <span class="pill">من أول سنة لـ ٧ سنين</span>
+      <span class="pill">ساعتين ١٥٠ جنيه</span>
+      <span class="pill">المشرفين المرافقين مجاناً</span>
+      <span class="pill">التجمع الخامس - القاهرة الجديدة</span>
+    </div>
+    <a class="callbtn big" href="tel:+201100352180">احجز الآن · 01100352180</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>المكان</h2>
+    <p class="sub">مدينة ألعاب داخلية مغلقة ومكيفة، كل الأنشطة على مستوى الأرض ومناسبة للأعمار الصغيرة.</p>
+    <p>جوه أرابيلا بلازا مول فيه منطقة سلايدات، وحيطة تسلق، وشبكة سبايدر، وترامبولين، ومدافع كور، وركن مكعبات وبناء، وعربيات صغيرة للأطفال، وقعدة للأهل يتابعوا منها الأطفال.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">العنوان</div><div class="v">بوبو فن سيتي — أرابيلا بلازا مول، التجمع الخامس، القاهرة الجديدة</div></div>
+      <div class="fact"><div class="k">السن</div><div class="v">من أول سنة لـ ٧ سنين</div></div>
+      <div class="fact"><div class="k">الأنشطة</div><div class="v">كلها على مستوى الأرض</div></div>
+      <div class="fact"><div class="k">المشرفين المرافقين</div><div class="v">دخول مجاني</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="activities" style="padding-top:0">
+  <div class="wrap">
+    <h2>الأنشطة</h2>
+    <p class="sub">كل حاجة الطلبة هيلعبوها موجودة تحت سقف واحد.</p>
+    <ul class="acts">
+      <li>السلايدات والبلاي ستراكتشر</li>
+      <li>حيطة التسلّق وشبكة السبايدر</li>
+      <li>الترامبولين ومدافع الكور</li>
+      <li>ركن المكعبات والبناء</li>
+      <li>العربيات الصغيرة</li>
+    </ul>
+  </div>
+</section>
+
+<section id="packages" style="padding-top:0">
+  <div class="wrap">
+    <h2>الباقات</h2>
+    <p class="sub">الأسعار للطفل الواحد.</p>
+    <div class="cards">
+      <div class="card">
+        <p class="name">ساعتين</p>
+        <p class="price">١٥٠ <small>جنيه للطفل</small></p>
+        <ul><li>دخول الطفل</li><li>كل الأنشطة</li></ul>
+      </div>
+      <div class="card">
+        <span class="tag">الأكثر طلباً</span>
+        <p class="name">٣ ساعات</p>
+        <p class="price">١٨٠ <small>جنيه للطفل</small></p>
+        <ul><li>دخول الطفل</li><li>كل الأنشطة</li></ul>
+      </div>
+      <div class="card">
+        <p class="name">٤ ساعات</p>
+        <p class="price">٢١٠ <small>جنيه للطفل</small></p>
+        <ul><li>دخول الطفل</li><li>كل الأنشطة</li></ul>
+      </div>
+      <div class="card">
+        <p class="name">الوجبة</p>
+        <p class="price">١٠٠ <small>جنيه للطفل</small></p>
+        <ul><li>تتضاف على أي باقة</li></ul>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:18px">المشرفين المرافقين: دخول مجاني.</p>
+  </div>
+</section>
+
+<section id="poster" style="padding-top:0">
+  <div class="wrap">
+    <h2>بوستر عرض المدارس</h2>
+    <p class="sub">الأسعار الرسمية من بوبو فن سيتي.</p>
+    <div class="poster">
+      <a href="assets/poster.jpg" target="_blank" rel="noopener"><img src="assets/poster.jpg" alt="بوستر عرض المدارس من بوبو فن سيتي: من أول سنة لحد ٧ سنين، ساعتين ١٥٠ جنيه، ٣ ساعات ١٨٠، ٤ ساعات ٢١٠"></a>
+      <div class="txt">
+        <p>الباقة بتحدد مدة اللعب جوّه المدينة، وكل الأنشطة داخلة في أي باقة.</p>
+        <p>الوجبة ١٠٠ جنيه للطفل، والمشرفين المرافقين دخولهم مجاني.</p>
+        <p>الأسعار للطفل الواحد.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="photos" style="padding-top:0">
+  <div class="wrap">
+    <h2>صور من المكان</h2>
+    <p class="sub">صور حقيقية من جوّه أرابيلا بلازا مول.</p>
+    <div class="grid">
+      <figure><img src="assets/blocks-ship.jpg" alt="طاولة مكعبات صفرا على شكل مركب وعليها مجسم كابتن كبير" loading="lazy"><figcaption>ركن المكعبات والبناء على شكل مركب.</figcaption></figure>
+      <figure><img src="assets/climbing-wall.jpg" alt="حيطة تسلّق بأشكال هندسية أزرق ورمادي وأسود وعليها مسامير ملوّنة" loading="lazy"><figcaption>حيطة التسلّق.</figcaption></figure>
+      <figure><img src="assets/purple-slide.jpg" alt="سلايد بنفسجي بحارتين جوّه شبكة وأرضية سودة عليها أسهم صفرا" loading="lazy"><figcaption>السلايد البنفسجي.</figcaption></figure>
+      <figure><img src="assets/trampoline.jpg" alt="ترامبولين بشبكة صفرا وسودة وراه سلايد أسود مفرود" loading="lazy"><figcaption>منطقة الترامبولين.</figcaption></figure>
+      <figure><img src="assets/tunnel.jpg" alt="نفق شبك بأرضية شبك ومراتب بنفسجي معلّقة وحبال على الجنبين" loading="lazy"><figcaption>النفق جوّه البلاي ستراكتشر.</figcaption></figure>
+      <figure><img src="assets/play-structure.jpg" alt="بلاي ستراكتشر بأنبوبة حمرا على الدور العالي وسلايد وردي وسلالم" loading="lazy"><figcaption>البلاي ستراكتشر.</figcaption></figure>
+      <figure><img src="assets/cars.jpg" alt="أربع عربيات دائرية أزرق وأصفر على قاعدة دائرية وراها قعدة الأهل" loading="lazy"><figcaption>العربيات الصغيرة.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="videos" style="padding-top:0">
+  <div class="wrap">
+    <h2>جولة بالفيديو</h2>
+    <p class="sub">فيديوهين من جوّه المكان، بيتشغّلوا هنا على طول.</p>
+    <div class="vids">
+      <figure class="vid">
+        <video controls playsinline preload="metadata" poster="assets/tour-1-poster.jpg" width="464" height="832" dir="ltr" aria-label="فيديو ١ — من جوّه البلاي ستراكتشر">
+          <source src="assets/tour-1.mp4" type="video/mp4">
+        </video>
+        <figcaption>فيديو ١ — من جوّه البلاي ستراكتشر.</figcaption>
+      </figure>
+      <figure class="vid">
+        <video controls playsinline preload="metadata" poster="assets/tour-2-poster.jpg" width="464" height="832" dir="ltr" aria-label="فيديو ٢ — أكياس اللكم ومدافع الكور">
+          <source src="assets/tour-2.mp4" type="video/mp4">
+        </video>
+        <figcaption>فيديو ٢ — أكياس اللكم ومدافع الكور.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book">
+      <h2>للحجز</h2>
+      <p>الحجز والاستفسار</p>
+      <p class="phone">01100352180</p>
+      <div class="rows">
+        <div><div class="k">العنوان</div><div class="v">أرابيلا بلازا مول، التجمع الخامس، القاهرة الجديدة</div></div>
+        <div><div class="k">السن</div><div class="v">من أول سنة لـ ٧ سنين</div></div>
+        <div><div class="k">قسم إدارة الحسابات</div><div class="v">01100352180</div></div>
+      </div>
+      <a class="wa" href="https://wa.me/201100352180">افتح واتساب</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    الصور والفيديوهات من المكان، والأسعار من عرض المدارس الرسمي. آخر تحديث ١٤ ديسمبر ٢٠٢٦.
+  </div>
+</footer>
+
+</body>
+</html>
